@@ -7,67 +7,81 @@
 <link rel="stylesheet" href="style.css">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<div class="particles"></div>
+<!-- LOADING -->
+<div id="loading">
+    <h1>🎮 LENDAS EFOOTBALL 2026</h1>
+    <p>Carregando campeonato...</p>
+</div>
 
-<header class="hero">
-    <h1 class="animate">LENDAS EFOOTBALL SURDOS</h1>
-    <p class="animate delay">Campeonato Oficial 2026</p>
-    <div id="contador"></div>
-    <button onclick="scrollToSection()">INSCREVA-SE JÁ</button>
+<!-- PARTÍCULAS -->
+<canvas id="particles"></canvas>
+
+<header>
+    <h1>🔥 LENDAS EFOOTBALL PARA SURDOS 🔥</h1>
+    <p>Bem-vindo ao maior campeonato gamer inclusivo!</p>
+    <h2 class="data-evento">📅 01 a 03 de Maio de 2026</h2>
 </header>
 
-<section class="evento">
-    <h2>01 a 03 de Maio de 2026</h2>
-    <p>Mostre que seu time é lendário!</p>
+<!-- CONTADOR -->
+<section class="contador">
+    <h2>⏳ Contagem Regressiva</h2>
+    <div id="timer">
+        <div><span id="dias">00</span><p>Dias</p></div>
+        <div><span id="horas">00</span><p>Horas</p></div>
+        <div><span id="minutos">00</span><p>Min</p></div>
+        <div><span id="segundos">00</span><p>Seg</p></div>
+    </div>
 </section>
 
-<section class="cards" id="inscricao">
+<!-- PLANOS -->
+<section class="cards">
+
+    <div class="card">
+        <h2>Visitante - 1 Dia</h2>
+        <h3>R$ 50,00</h3>
+        <p>✔ Café da manhã<br>✔ Almoço</p>
+    </div>
 
     <div class="card destaque">
-        <h3>Equipe</h3>
-        <p class="preco">R$ 200,00</p>
-        <ul>
-            <li>🏆 Troféus</li>
-            <li>☕ Café da manhã</li>
-            <li>🍛 Almoço e jantar</li>
-            <li>⚽ 3 dias de campeonato</li>
-        </ul>
+        <h2>Visitante - 2 Dias</h2>
+        <h3>R$ 100,00</h3>
+        <p>✔ Café da manhã (2 dias)<br>✔ Almoço (2 dias)</p>
     </div>
 
     <div class="card">
-        <h3>Visitante 1 Dia</h3>
-        <p class="preco">R$ 50,00</p>
-        <ul>
-            <li>☕ Café</li>
-            <li>🍛 Almoço</li>
-        </ul>
-    </div>
-
-    <div class="card">
-        <h3>Visitante 2 Dias</h3>
-        <p class="preco">R$ 100,00</p>
-        <ul>
-            <li>☕ Café (2 dias)</li>
-            <li>🍛 Almoço (2 dias)</li>
-        </ul>
+        <h2>Equipe Completa</h2>
+        <h3>R$ 200,00</h3>
+        <p>✔ Campeonato 3 dias<br>✔ Troféus<br>✔ Alimentação completa</p>
     </div>
 
 </section>
 
-<section class="contato">
-    <h2>GARANTA SUA VAGA</h2>
-    <a class="btn" href="https://wa.me/5511990095995" target="_blank">WhatsApp</a>
-    <a class="btn grupo" href="https://chat.whatsapp.com/GawlfPnFdea4kN3d56t7h5" target="_blank">Entrar no Grupo
-</a>
+<!-- BOTÃO PRINCIPAL -->
+<section class="vaga">
+    <a href="https://wa.me/5511990095995" target="_blank" class="btn-vaga">
+        🚀 GARANTA SUA VAGA AGORA
+    </a>
 </section>
-
-<a href="https://wa.me/5511990095995" class="whatsapp-fixo" target="_blank">💬</a>
 
 <footer>
-©️ 2026 Lendas eFootball Surdos
+    <p>© 2026 Lendas eFootball Surdos</p>
 </footer>
+
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
+<a href="https://chat.whatsapp.com/GawlfPnFdea4kN3d56t7h5?mode=gi_t"
+   target="_blank"
+   class="whatsapp-float"
+   onclick="efeitoClick()">
+
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="22" height="22" fill="white">
+       <path d="M16 .4C7.2.4 0 7.6 0 16.4c0 2.9.8 5.7 2.2 8.2L0 32l7.6-2.2c2.4 1.3 5.1 2 8 2 8.8 0 16-7.2 16-16S24.8.4 16 .4zm0 29c-2.6 0-5.1-.7-7.3-2l-.5-.3-4.5 1.3 1.3-4.4-.3-.5c-1.4-2.3-2.1-4.9-2.1-7.6C2.6 8.5 8.5 2.6 16 2.6S29.4 8.5 29.4 16 23.5 29.4 16 29.4zm7.2-9.8c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.9.2-.2.3-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.7-.6-3.3-2-.6-.6-1-1.3-1.1-1.6-.1-.3 0-.5.2-.7.2-.2.3-.4.5-.6.2-.2.3-.3.4-.6.1-.2 0-.5 0-.7 0-.2-.9-2.1-1.3-2.9-.3-.7-.7-.6-.9-.6h-.8c-.3 0-.7.1-1 .4-.3.3-1.3 1.3-1.3 3.1s1.4 3.6 1.6 3.9c.2.3 2.7 4.1 6.6 5.7.9.4 1.6.6 2.1.7.9.3 1.7.2 2.4.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.1-.3-.2-.7-.4z"/>
+   </svg>
+
+   Entrar no Grupo
+</a>
 
 <script src="script.js"></script>
 </body>
